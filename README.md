@@ -1,4 +1,4 @@
-# Writer (writer)
+# Writer
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,276 +66,135 @@
 
 Writer is a generative AI platform purpose-built for the enterprise. The Writer AI Studio Platform API exposes the proprietary Palmyra family of LLMs, knowledge-graph retrieval, no-code Application invocation, tool calling, vision, translation, and content guardrails for enterprise content, summarization, and process-automation workflows.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/writer/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/writer/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · LLM · Enterprise · Content Generation · Palmyra · Agents · Foundation Models
 
-## Tags
+## Writer on APIs.io
 
-- AI
-- LLM
-- Enterprise
-- Content Generation
-- Palmyra
-- Agents
+Everything profiled for Writer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/writer/](https://apis.io/providers/writer/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (7)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-19
+- [Writer File API](https://apis.io/apis/writer/writer-file-api-api/) — The File API API from Writer — 4 operation(s) for file api.
+- [Writer Generation API](https://apis.io/apis/writer/writer-generation-api-api/) — The Generation API API from Writer — 5 operation(s) for generation api.
+- [Writer KG API](https://apis.io/apis/writer/writer-kg-api-api/) — The KG API API from Writer — 5 operation(s) for kg api.
+- [Writer Template API](https://apis.io/apis/writer/writer-template-api/) — The template API from Writer — 4 operation(s) for template.
+- [Writer Tools API](https://apis.io/apis/writer/writer-tools-api-api/) — The Tools API API from Writer — 2 operation(s) for tools api.
+- [Writer Translation API](https://apis.io/apis/writer/writer-translation-api/) — The Translation API from Writer — 1 operation(s) for translation.
+- [Writer Vision API](https://apis.io/apis/writer/writer-vision-api/) — The Vision API from Writer — 1 operation(s) for vision.
 
-## APIs
+### Published properties
 
-### Writer Chat Completion API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Generates multi-turn conversational completions using Palmyra family models with streaming, tool calling, and structured outputs.
+#### Agentic access (1)
 
-- **Human URL:** [https://dev.writer.com/api-reference/chat-api](https://dev.writer.com/api-reference/chat-api)
-- **Base URL:** `https://api.writer.com/v1`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Writer Agentic Access](https://apis.io/agentic-access/writer/writer-agentic-access/)
 
-- Chat
-- Completions
-- LLM
+#### Collections (8)
 
-#### Properties
+Postman and Open Collection request collections.
 
-- [Documentation](https://dev.writer.com/api-guides/chat-completion)
-- [API Reference](https://dev.writer.com/api-reference/chat-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [API](https://apis.io/collections/writer/open-writer/)
+- [File API API](https://apis.io/collections/writer/open-writer-file-api-api/)
+- [File API Generation API API](https://apis.io/collections/writer/open-writer-generation-api-api/)
+- [File API KG API API](https://apis.io/collections/writer/open-writer-kg-api-api/)
+- [File API template API](https://apis.io/collections/writer/open-writer-template-api/)
+- [File API Tools API API](https://apis.io/collections/writer/open-writer-tools-api-api/)
+- [File API Translation API](https://apis.io/collections/writer/open-writer-translation-api/)
+- [File API Vision API](https://apis.io/collections/writer/open-writer-vision-api/)
 
-### Writer Text Generation API
+#### Governance rules (1)
 
-Single-shot text completion endpoint for prompts that don't require conversational context.
+Spectral rulesets for the provider's contracts.
 
-- **Human URL:** [https://dev.writer.com/api-reference/completion-api](https://dev.writer.com/api-reference/completion-api)
-- **Base URL:** `https://api.writer.com/v1`
+- [Writer — cerebro rules](https://apis.io/rules/writer/writer-cerebro-spectral-rules/)
 
-#### Tags
+#### Security (2)
 
-- Completions
-- Text Generation
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Properties
+- [Writer Authentication](https://apis.io/security/writer/writer-authentication/)
+- [Writer Domain Security](https://apis.io/security/writer/writer-domain-security/)
 
-- [Documentation](https://dev.writer.com/api-guides/text-generation)
-- [API Reference](https://dev.writer.com/api-reference/completion-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Plans and pricing (1)
 
-### Writer Tool Calling API
+Published plans, tiers and prices.
 
-Defines and executes custom functions and external service integrations during chat completions.
+- [Writer Plans Pricing](https://apis.io/plans/writer/writer-plans-pricing/)
 
-- **Human URL:** [https://dev.writer.com/api-guides/tool-calling](https://dev.writer.com/api-guides/tool-calling)
-- **Base URL:** `https://api.writer.com/v1`
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Tools
-- Function Calling
+- [Writer Rate Limits](https://apis.io/rate-limits/writer/writer-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [Documentation](https://dev.writer.com/api-guides/tool-calling)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### Writer Knowledge Graph API
+- [Writer Finops](https://apis.io/finops/writer/writer-finops/)
 
-Builds and queries graph-based retrieval indexes that connect enterprise data sources to agents for accurate, grounded responses.
+## Where to find this API
 
-- **Human URL:** [https://dev.writer.com/api-reference/graph-api](https://dev.writer.com/api-reference/graph-api)
-- **Base URL:** `https://api.writer.com/v1`
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Tags
-
-- Knowledge Graph
-- RAG
-- Retrieval
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/knowledge-graph)
-- [API Reference](https://dev.writer.com/api-reference/graph-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Files API
-
-Upload, download, list, and delete files; attach them to Knowledge Graphs and Agents.
-
-- **Human URL:** [https://dev.writer.com/api-reference/file-api](https://dev.writer.com/api-reference/file-api)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Files
-- Storage
-- Documents
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/file-management)
-- [API Reference](https://dev.writer.com/api-reference/file-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Applications API
-
-Invokes no-code agents and AI Studio Applications as microservices or programmatically triggers Blueprints via HTTP.
-
-- **Human URL:** [https://dev.writer.com/api-reference/application-api](https://dev.writer.com/api-reference/application-api)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Applications
-- No-Code
-- Agents
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/applications)
-- [API Reference](https://dev.writer.com/api-reference/application-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Vision API
-
-Submits images and documents with a prompt to generate an analysis using vision-capable Palmyra models.
-
-- **Human URL:** [https://dev.writer.com/api-guides/vision](https://dev.writer.com/api-guides/vision)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Vision
-- Multimodal
-- Documents
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/vision)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Web Search API
-
-Queries the web for real-time information to include in agent responses, with citation support.
-
-- **Human URL:** [https://dev.writer.com/api-guides/web-search](https://dev.writer.com/api-guides/web-search)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Web Search
-- Real-Time
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/web-search)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Translation API
-
-Converts text between 30+ supported languages with enterprise tone and style guidance.
-
-- **Human URL:** [https://dev.writer.com/api-guides/translation](https://dev.writer.com/api-guides/translation)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Translation
-- Languages
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/translation)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Models API
-
-Lists Palmyra models and external models (e.g., AWS Bedrock) accessible to the account, with metadata and parameters.
-
-- **Human URL:** [https://dev.writer.com/api-reference/model-api](https://dev.writer.com/api-reference/model-api)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Models
-- Catalog
-
-#### Properties
-
-- [API Reference](https://dev.writer.com/api-reference/model-api)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer Guardrails API
-
-Enforces content safety, PII protection, and compliance policies across AI agents and chat completions.
-
-- **Human URL:** [https://dev.writer.com/api-guides/guardrails](https://dev.writer.com/api-guides/guardrails)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- Guardrails
-- Safety
-- PII
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/guardrails)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Writer API Keys API
-
-Programmatically creates, lists, and rotates API keys for authenticating to the Writer Platform.
-
-- **Human URL:** [https://dev.writer.com/api-guides/quickstart](https://dev.writer.com/api-guides/quickstart)
-- **Base URL:** `https://api.writer.com/v1`
-
-#### Tags
-
-- API Keys
-- Authentication
-
-#### Properties
-
-- [Documentation](https://dev.writer.com/api-guides/quickstart)
-- [OpenAPI](openapi/writer-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/writer.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/writer.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/writer)
-- [LinkedIn](https://www.linkedin.com/company/getwriter)
 - [Website](https://writer.com/)
 - [Documentation](https://dev.writer.com/)
-- [Plans](plans/writer-plans-pricing.yml)
-- [Rate Limits](rate-limits/writer-rate-limits.yml)
-- [Fin Ops](finops/writer-finops.yml)
-- [Integrations](https://writer.com/partners/)
-- [L L Ms Txt](https://api.writer.com/llms.txt)
+- [Pricing](https://writer.com/plans/)
+- [Blog](https://writer.com/blog/feed/)
+- [GitHub](https://github.com/writer)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 37.3** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 49.5 |
+| Contract governance | 45.5 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 31.6 |
+
+**Agent readiness 22.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/writer/](https://apis.io/providers/writer/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Writer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/writer/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
